@@ -1,0 +1,18 @@
+.Le{
+    position: absolute;
+    background-color: blue;
+    width: 15%;
+    height: 60%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+.paragrafoLe{
+    color: black;
+    font-size: 26px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}

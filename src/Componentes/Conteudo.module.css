@@ -1,0 +1,13 @@
+.Conteudo{
+    position: absolute;
+    background-color: greenyellow;
+    width: 60%;
+    height: 60%;
+    left: 15%;
+    
+}
+.paragrafoConteudo{
+    color: black;
+    font-size: 26px;
+    text-align: center;
+}
